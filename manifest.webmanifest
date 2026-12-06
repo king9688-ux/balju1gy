@@ -22,5 +22,12 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
+  ],
+  "id": "/",
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://balju1gy.milibab.kr/manifest.webmanifest"
+    }
   ]
 }
